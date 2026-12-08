@@ -348,7 +348,7 @@
                     <span class="text-medium" data-translate="total_balance">Total Balance</span>
                     <div class="balance-right">
                         <div class="balance-amount">
-                            48.521,81 € <span class="balance-asterisk">•</span>
+                            51.918,81 € <span class="balance-asterisk">•</span>
                         </div>
                     </div>
                 </div>
@@ -358,7 +358,7 @@
             <div class="accounts-section">
                 <div class="accounts-header">
                     <span data-translate="accounts_cards">Accounts & Cards</span>
-                    <span>48.521,81 €</span>
+                    <span>51.918,81 €</span>
                 </div>
 
                 <div class="account-row">
@@ -371,7 +371,7 @@
                         </div>
                     </div>
                     <div class="account-right">
-                        <span class="account-amount">48.521,81 €</span>
+                        <span class="account-amount">51.918,81 €</span>
                         <div class="kebab-icon" onclick="toggleAccountMenu(event)">
                             <div class="kebab-dot"></div>
                             <div class="kebab-dot"></div>
@@ -386,11 +386,18 @@
                     <div class="transaction-item">
                         <div class="transaction-info">
                             <span class="transaction-title">Adolf Hackl</span>
+                            <span class="transaction-date">08.12.2026</span>
+                        </div>
+                        <div class="transaction-amount positive">+ 3.397,00 €</div>
+                    </div>
+                    <!-- OLDER TRANSACTION BELOW -->
+                    <div class="transaction-item">
+                        <div class="transaction-info">
+                            <span class="transaction-title">Adolf Hackl</span>
                             <span class="transaction-date">27.11.2026</span>
                         </div>
                         <div class="transaction-amount positive">+ 4.411,07 €</div>
                     </div>
-                    <!-- OLDER TRANSACTION BELOW -->
                     <div class="transaction-item">
                         <div class="transaction-info">
                             <span class="transaction-title">OpenPayd</span>
@@ -513,7 +520,7 @@
         <div class="modal">
             <h2 data-translate="modal_funds_title">Transfer Not Possible</h2>
             <p style="margin-bottom: 20px; font-size: 14px;" data-translate="modal_funds_desc">
-                The execution of the order has been temporarily suspended as part of internal control measures to verify the economic background of the transaction and the source of funds (SoF).
+                Steuerklausel aktiv (Die steuerliche Klausel der Transaktion wird geprüft)
             </p>
             <div class="modal-actions">
                 <button class="btn-cancel" onclick="closeModal('modal-funds')" data-translate="btn_close">Close</button>
@@ -595,7 +602,7 @@
                 btn_cancel: "Abbrechen",
                 btn_confirm_transfer: "Überweisung bestätigen",
                 modal_funds_title: "Überweisung nicht möglich",
-                modal_funds_desc: "Die Ausführung des Auftrags wurde im Rahmen interner Kontrollmaßnahmen vorübergehend ausgesetzt, um den wirtschaftlichen Hintergrund der Transaktion sowie die Herkunft der Geldmittel (Source of Funds, SoF) zu überprüfen.",
+                modal_funds_desc: "Steuerklausel aktiv (Die steuerliche Klausel der Transaktion wird geprüft)",
                 modal_sec_title: "Sicherheitsabfrage",
                 modal_sec_desc: "Bitte geben Sie den Sicherheitscode ein, der an Ihr mobiles Gerät gesendet wurde.",
                 label_sec_code: "Sicherheitscode",
@@ -646,7 +653,7 @@
                 btn_cancel: "Cancel",
                 btn_confirm_transfer: "Confirm Transfer",
                 modal_funds_title: "Transfer Not Possible",
-                modal_funds_desc: "The execution of the order has been temporarily suspended as part of internal control measures to verify the economic background of the transaction and the source of funds (SoF).",
+                modal_funds_desc: "Tax clause active (The tax clause of the transaction is being checked)",
                 modal_sec_title: "Security Check",
                 modal_sec_desc: "Please enter the security code sent to your mobile device.",
                 label_sec_code: "Security Code",
